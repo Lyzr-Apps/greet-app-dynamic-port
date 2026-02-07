@@ -1,0 +1,21 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "698716c836278c48a899e77f",
+  "test_message": "James",
+  "expected_purpose": "Generates warm, personalized greeting messages based on user's name",
+  "timestamp": "2026-02-07T10:42:06.239654",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Hey James! It's great to have you here\u2014hope your day is off to a fantastic start!",
+      "user_name": "James"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2024-06-13T13:09:18Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"greeting\": \"Hey James! It's great to have you here\u2014hope your day is off to a fantastic start!\",\n    \"user_name\": \"James\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Greeting Agent\",\n    \"timestamp\": \"2024-06-13T13:09:18Z\"\n  }\n}"
+}

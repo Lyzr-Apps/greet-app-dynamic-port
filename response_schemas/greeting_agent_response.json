@@ -1,0 +1,43 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "698716c836278c48a899e77f",
+  "agent_purpose": "greeting_generator",
+  "description": "Generates warm, personalized greeting messages based on user's name",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "greeting": "string",
+      "user_name": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Hey James! It's great to have you here\u2014hope your day is off to a fantastic start!",
+      "user_name": "James"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2024-06-13T13:09:18Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:42:06.240369",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Hey James! It's great to have you here\u2014hope your day is off to a fantastic start!",
+      "user_name": "James"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2024-06-13T13:09:18Z"
+    }
+  },
+  "test_passed": true
+}

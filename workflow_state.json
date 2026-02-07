@@ -1,0 +1,15 @@
+{
+  "agents": {
+    "greeting_agent": {
+      "agent_id": "698716c836278c48a899e77f",
+      "name": "Greeting Agent",
+      "node_id": "greeting_agent",
+      "status": "active"
+    }
+  },
+  "workflow_metadata": {
+    "created_at": "2026-02-07T00:00:00Z",
+    "total_agents": 1,
+    "workflow_type": "single_agent"
+  }
+}
